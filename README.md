@@ -128,6 +128,28 @@ The chat endpoint supports non-streaming text messages with `role` and `content`
 - Different prompts can become identical after masking. Keep users with different data permissions in separate deployments, or disable caching for personalized answers.
 - The default dashboard has no admin key. Keep it local. Before exposing a service, review authentication, TLS, rate limits, data retention and tenant isolation.
 
+## Troubleshooting
+
+### Port 8080 is already in use
+
+Set `PROXY_PORT=8081` in your `.env` file and restart:
+
+```bash
+docker compose up -d
+```
+
+### Check whether the proxy is running
+
+```bash
+docker compose ps
+```
+
+### View backend logs
+
+```bash
+docker compose logs -f proxy
+```
+
 ## Development
 
 [FastAPI gateway](gateway.py) · [SQLite metrics](metrics.py) · [React routes](src/routes) · [Backend tests](test_gateway.py)
