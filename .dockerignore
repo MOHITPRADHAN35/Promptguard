@@ -1,0 +1,6 @@
+*
+!requirements.txt
+!gateway.py
+!metrics.py
+!dist
+!dist/**

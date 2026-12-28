@@ -1,0 +1,33 @@
+name: promptguard
+services:
+  proxy:
+    build: .
+    ports:
+      - "127.0.0.1:${PROXY_PORT:-8080}:8080"
+    environment:
+      DB_PATH: /data/requests.db
+      REDIS_URL: redis://redis:6379/0
+      LOG_PREVIEWS: ${LOG_PREVIEWS:-true}
+      CACHE_TTL: ${CACHE_TTL:-3600}
+      VIRTUAL_KEY: ${VIRTUAL_KEY:-my-app-virtual-key}
+      ADMIN_KEY: ${ADMIN_KEY:-}
+      UPSTREAM_URL: ${UPSTREAM_URL:-https://api.openai.com/v1}
+      UPSTREAM_KEY: ${UPSTREAM_KEY:-}
+      MODEL_PRICES: ${MODEL_PRICES:-}
+    volumes:
+      - logs:/data
+    depends_on:
+      redis:
+        condition: service_healthy
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--save", "", "--appendonly", "no", "--maxmemory", "128mb", "--maxmemory-policy", "allkeys-lru"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      timeout: 2s
+      retries: 10
+volumes:
+  logs:
+
+

@@ -1,0 +1,49 @@
+WEBVTT
+
+00:01.000 --> 00:04.600
+What happens between send and reply?
+
+00:06.000 --> 00:08.000
+Meet Promptguard.
+
+00:09.300 --> 00:14.600
+Point your app at one local address,
+and use your virtual key.
+
+00:15.400 --> 00:19.500
+Now, open the playground. Try a payment
+question.
+
+00:20.200 --> 00:23.700
+Watch the email address and the secret
+key disappear
+
+00:23.700 --> 00:26.300
+before the message reaches the model.
+
+00:27.000 --> 00:29.100
+Send it again.
+
+00:30.000 --> 00:33.450
+This time, the answer comes straight
+from the cache.
+
+00:33.500 --> 00:35.800
+No extra model cost.
+
+00:36.700 --> 00:39.200
+An attempt to override the
+instructions?
+
+00:39.250 --> 00:42.000
+Blocked, before it goes any further.
+
+00:42.800 --> 00:46.500
+See what you spent, what you saved, and
+what you stopped.
+
+00:46.650 --> 00:48.800
+All in one place.
+
+00:50.100 --> 00:54.100
+Promptguard. Your proxy. Your control.
