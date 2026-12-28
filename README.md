@@ -151,6 +151,25 @@ docker compose up -d --build
 
 Stop the services with `docker compose down`. This preserves the SQLite volume.
 
+## Contributors
+
+<table>
+  <tr>
+    <td align="center" width="180">
+      <a href="https://github.com/MOHITPRADHAN35">
+        <img src="https://avatars.githubusercontent.com/u/167631114?v=4&amp;s=200" width="100" height="100" alt="MOHITPRADHAN35 on GitHub"><br>
+        <strong>@MOHITPRADHAN35</strong>
+      </a>
+    </td>
+    <td align="center" width="180">
+      <a href="https://github.com/Aditya-ha11">
+        <img src="https://avatars.githubusercontent.com/u/184802629?v=4&amp;s=200" width="100" height="100" alt="Aditya-ha11 on GitHub"><br>
+        <strong>@Aditya-ha11</strong>
+      </a>
+    </td>
+  </tr>
+</table>
+
 ## License
 
 The proxy implementation uses the [MIT license](LICENSE). The supplied frontend and third-party dependencies retain their respective licenses.
