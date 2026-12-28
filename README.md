@@ -4,7 +4,7 @@
 
 [![Watch the 55-second Promptguard demo with audio and English captions](docs/demo.gif)](https://mohitpradhan35.github.io/Promptguard/)
 
-**[Watch the 55-second film with sound](https://mohitpradhan35.github.io/Promptguard/)** · [Download MP4](https://raw.githubusercontent.com/MOHITPRADHAN35/Promptguard/main/docs/launch.mp4) · [Quick start](#quick-start) · [Architecture](#architecture) · [Configuration](#configuration)
+**[Watch the 55-second film with sound](https://mohitpradhan35.github.io/Promptguard/)** · [Download MP4](https://raw.githubusercontent.com/MOHITPRADHAN35/Promptguard/main/docs/launch.mp4) · [Quick start](#quick-start) · [Architecture](#architecture) · [Configuration](#configuration) 
 
 ## Quick start
 
